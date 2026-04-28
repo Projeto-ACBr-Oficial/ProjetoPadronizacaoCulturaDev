@@ -209,3 +209,4 @@ Métodos que implementam uma Interface específica, podem ser colocados juntos e
 - [Castle Engine Coding Conventions](https://castle-engine.io/coding_conventions)
 - [Delphi Language Coding Standards Document](https://web.archive.org/web/20170607183644/http://kodu.ut.ee/~jellen/delphi/cs.html)
 - [Project JEDI Delphi Language Style Guide](https://wiki.delphi-jedi.org/wiki/Style_Guide)
+- [Convenções Raize (Ray Konopka)](https://raize.com/wp-content/uploads/RaizeDelphiCodingStyleGuide.pdf)

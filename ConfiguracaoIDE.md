@@ -20,6 +20,8 @@ Estamos disponibilizando também o arquivo que vai ajudar a configurar a IDE.
 - Recomendamos usar o [fcpupdeluxe](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/). Ele permite fazer instalação de várias versões na mesma máquina e facilita a instalação dos compiladores e requisitos para crosscompiling.
   - Fique atento que ele vai instalar uma versão seguindo a versão que foi baixada. Ou seja, se você baixou o fcpupdeluxe versão 64 bits, ao fazer uma instalação do Lazarus, ele vai utilizar como padrão a versão 64 bits. Se não desejar isso, é necessário alterar as configurações.
 
+- O fcpupdeluxe permite fazer a atualização de uma versão já instalada (exemplo Laz 4.2 -> 4.6 ou FPC 3.2.2 -> 3.3.1). **Não recomendamos** isso. Há relatos de problemas e os próprios desenvolvedores do fcpudeluxe dizem que não é recomendado. Use uma pasta diferente para cada versão. Se for o caso, exporte ou migre suas configurações da versão antiga como descrito abaixo.
+
 - Uma boa maneira de diferenciar visualmente as versões instaladas é usar um ícone diferente para o atalho criado pelo fpcup e uma cor diferente para o "Gutter" do editor de código. O "Gutter" é a barra vertical do Editor de código, onde aparecem os números de bookmars, ao lado dos números das linhas. Configure em menu Tools -> Options -> Editor -> Display -> Colors -> Clique no Gutter e escolha a cor em "Background".
 
   <!-- markdownlint-disable MD033 -->
