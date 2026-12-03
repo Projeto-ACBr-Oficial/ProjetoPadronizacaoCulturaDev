@@ -199,6 +199,10 @@ end;
 
  **Obs.:** Apesar disso há muito uso de `with` no código Pascal do ACBr. É necessário refatorar esse código **apenas** se você estiver trabalhando nele.
 
+## Evite o uso de Variant sem uma necessidade
+
+ O uso do tipo `Variant` é desaconselhado. Ele gera perda de segurança de tipos em tempo de compilação (Compile-Time Type Safety), perda de performance, comportamento fragmentado e também pode gerar bugs difíceis de encontrar.
+
 ## Evite recursos da linguagem que possam gerar erros facilmente ou tornem mais difícil a manutenção
 
 In Delphi, refrain from using new language features until the product fully supports it including at least these bits:
@@ -222,6 +226,14 @@ Sempre que precisamos alterar um comportamento, API (veja definição abaixo) ou
 2. Monitorar o tópico com dúvidas, enquanto não chega a data X, avaliando possíveis problemas que poderiam indicar que a mudança precisa ser adiada.
 3. Na data X publicar a alteração. Se necessário um novo tópico.
     - Em alguns casos, algum recurso não deve mais funcionar e nao é possível manter a compatibilidade. Nesses casos é preferível que o commit quebre **compilações** que façam uso do recurso. Quebrar na compilação é muito melhor do que deixar um comportamento indesejado sendo executado. Assim o programador pode identificar a alteração necessária de cara. Se isso não acontecer, talvez o programador só perceba o problema tempos depois. Mas aí a possibilidade do comportamento já ter causado danos irreversíveis é real. Veja também o "Fail Fast principle".
+
+## Criação de novas propriedades
+
+Novas propriedades embora possam ajudar, geram também carga técnica. Por exemplo, uma configuração nova em um componente gera também alterações nas classes de alto nível da Lib e possivelmente métodos tanto na Lib como no ACBrMonitor. Por isso, é necessário antes sempre validar o seguinte:
+
+1. A propriedade é realmente necessária? Será que ela não pode ser deduzida de outras propriedades já existentes?
+2. Mesmo que ela seja necessária, será que ela precisa ser exposta na interface? Não poderia ser ela apenas interna no código?
+3. Se ela precisa ser exposta, é necessário garantir a fácil utilização pelo usuário depois de implementada. Por exemplo, se ela foi implementada no componente, também será necessário implementação via métodos de configuração na Lib e Monitor?
 
 ## Criação de APIs
 
