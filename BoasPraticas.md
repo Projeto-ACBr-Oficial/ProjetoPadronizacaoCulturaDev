@@ -324,6 +324,7 @@ Comentários servem para descrever o que o código faz, ou melhor ainda, **por q
 ## Referências
 
  Algumas referências em caso de dúvidas:
- 1 - <https://devblogs.microsoft.com/oldnewthing/20250925-00/?p=111627>
- 2 - <https://devblogs.microsoft.com/oldnewthing/20251006-00/?p=111655>
- 3 - <https://devblogs.microsoft.com/oldnewthing/20251023-00/?p=111716>
+ 
+ 1. <https://devblogs.microsoft.com/oldnewthing/20250925-00/?p=111627>
+ 2. <https://devblogs.microsoft.com/oldnewthing/20251006-00/?p=111655>
+ 3. <https://devblogs.microsoft.com/oldnewthing/20251023-00/?p=111716>
